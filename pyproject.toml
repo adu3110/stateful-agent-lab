@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stateful-agent-lab"
+version = "0.1.0"
+description = "Reproducible agents with typed memory, tool calls, planning, and trajectory scoring"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Aditi Chatterji", email = "aditi@aditichatterji.com" }]
+keywords = ["agents", "memory", "planning", "trajectory", "llm", "eval"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.scripts]
+stateful-agent = "agent.agent:main"
+
+[project.urls]
+Homepage = "https://github.com/adu3110/stateful-agent-lab"
+Repository = "https://github.com/adu3110/stateful-agent-lab"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent*"]
